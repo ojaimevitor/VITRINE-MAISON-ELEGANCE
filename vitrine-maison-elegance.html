@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="@ojaimevitor">
+    <title>MAISON ÉLÉGANCE - Catálogo Premium</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { font-family: 'Inter', sans-serif; }
+        .no-select { user-select: none; -webkit-user-select: none; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .fade-in { animation: fadeIn 0.6s ease-out forwards; }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+    <!-- © 2026 @ojaimevitor - Todos os direitos reservados -->
+
+    <!-- HERO -->
+    <section class="no-select relative min-h-screen flex flex-col items-center justify-center bg-gradient-to-b from-gray-50 to-white px-6">
+        <div class="absolute inset-0 opacity-[0.02]" style="background-image: url(\"data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23000000' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E\")"></div>
+        
+        <div class="relative z-10 text-center max-w-4xl mx-auto">
+            <span class="inline-block px-4 py-1.5 text-xs tracking-[0.3em] uppercase text-amber-700 bg-amber-50 rounded-full mb-6">Coleção 2026</span>
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-light tracking-tight text-gray-900 mb-4">
+                MAISON
+                <span class="block text-amber-600 font-normal">ÉLÉGANCE</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-500 font-light max-w-xl mx-auto leading-relaxed mb-8">
+                Curadoria exclusiva de acessórios premium para quem valoriza o excepcional
+            </p>
+            <button onclick="scrollToCatalog()" class="group inline-flex items-center gap-3 px-10 py-4 bg-gray-900 text-white text-sm tracking-wider uppercase hover:bg-gray-800 transition-all duration-500 rounded-full shadow-xl hover:shadow-2xl hover:-translate-y-1">
+                Ver Produtos
+                <svg class="w-4 h-4 group-hover:translate-y-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+        </div>
+
+        <div class="absolute bottom-0 left-0 right-0 bg-gray-900 text-white py-4">
+            <div class="max-w-6xl mx-auto px-6 flex flex-wrap justify-center md:justify-around gap-6 md:gap-4">
+                <div class="flex items-center gap-3 text-sm">
+                    <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0"/></svg>
+                    </div>
+                    <span class="font-light">Frete Rápido</span>
+                </div>
+                <div class="flex items-center gap-3 text-sm">
+                    <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+                    </div>
+                    <span class="font-light">Troca Fácil</span>
+                </div>
+                <div class="flex items-center gap-3 text-sm">
+                    <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                    </div>
+                    <span class="font-light">Pagamento Seguro</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section id="catalogo" class="py-20 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-light text-gray-900 mb-3">Nossa Coleção</h2>
+                <p class="text-gray-500 font-light">Peças selecionadas com curadoria especial</p>
+            </div>
+
+            <div class="flex flex-col lg:flex-row gap-6 items-center justify-between mb-12">
+                <div id="filters" class="flex flex-wrap justify-center gap-3"></div>
+                <div class="relative w-full lg:w-80">
+                    <svg class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                    <input id="search" type="text" placeholder="Buscar produtos..." class="w-full pl-12 pr-4 py-3 bg-gray-50 border border-gray-200 rounded-full text-sm focus:outline-none focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500 transition-all">
+                </div>
+            </div>
+
+            <div id="produtos-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8"></div>
+            <div id="no-results" class="hidden text-center py-20">
+                <p class="text-gray-400 text-lg">Nenhum produto encontrado</p>
+                <button onclick="resetFilters()" class="mt-4 text-amber-600 hover:text-amber-700 text-sm font-medium">Limpar filtros</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-20 px-6 bg-gray-50">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-light text-gray-900 mb-3">Dúvidas Frequentes</h2>
+                <p class="text-gray-500 font-light">Tudo o que você precisa saber</p>
+            </div>
+            <div id="faq" class="space-y-4"></div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-white py-16 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <h3 class="text-2xl font-light mb-4">MAISON <span class="text-amber-500">ÉLÉGANCE</span></h3>
+                    <p class="text-gray-400 font-light text-sm leading-relaxed">Curadoria exclusiva de acessórios premium para quem valoriza o excepcional.</p>
+                </div>
+                <div>
+                    <h4 class="text-sm uppercase tracking-wider mb-4 text-gray-300">Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">Termos de Uso</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">Política de Privacidade</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-sm uppercase tracking-wider mb-4 text-gray-300">Contato</h4>
+                    <a href="mailto:contato@exemplo.com" class="text-gray-400 hover:text-white transition-colors text-sm">contato@exemplo.com</a>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 mb-8">
+                <div class="bg-gray-800/50 rounded-xl p-4 text-center">
+                    <p class="text-amber-400 text-xs uppercase tracking-wider mb-1">⚠️ Aviso</p>
+                    <p class="text-gray-400 text-sm">Projeto demonstrativo de portfólio. Preços e produtos são ilustrativos. Sem compra real.</p>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+                <p class="text-gray-500 text-sm">Desenvolvido por <span class="text-amber-500 font-medium">@ojaimevitor</span> — © 2026</p>
+                <p class="text-gray-700 text-xs tracking-widest uppercase opacity-50">Watermark • Projeto Protegido • @ojaimevitor</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL -->
+    <div id="modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm" onclick="closeModal(event)">
+        <div class="relative bg-white rounded-3xl max-w-4xl w-full max-h-[90vh] overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
+            <button onclick="closeModal()" class="absolute top-4 right-4 z-10 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center hover:bg-gray-100 transition-colors">
+                <svg class="w-5 h-5 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+            <div class="grid md:grid-cols-2 max-h-[90vh] overflow-y-auto">
+                <div class="bg-gray-100 aspect-square md:aspect-auto">
+                    <img id="modal-img" src="" alt="" class="w-full h-full object-cover">
+                </div>
+                <div id="modal-content" class="p-8 md:p-10 flex flex-col"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // © 2026 @ojaimevitor
+        console.log('%c⚠️ Projeto protegido', 'color: #c9a962; font-size: 20px; font-weight: bold;');
+        console.log('%c© 2026 @ojaimevitor - Todos os direitos reservados', 'color: #666; font-size: 12px;');
+
+        // Anti-cópia
+        document.addEventListener('contextmenu', e => e.preventDefault());
+
+        // Dados
+        const produtos = [
+            { id: 1, nome: "Relógio Classic Gold", preco: 899.90, categoria: "Acessórios", selo: "Novo", imagem: "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=400&h=400&fit=crop", descricao: "Relógio elegante com acabamento dourado e pulseira de couro legítimo.", cores: ["Dourado", "Prateado", "Rose"], tamanhos: ["Único"] },
+            { id: 2, nome: "Bolsa Leather Premium", preco: 1299.00, categoria: "Mais vendidos", selo: "Mais vendido", imagem: "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&h=400&fit=crop", descricao: "Bolsa em couro italiano com compartimentos internos e alça ajustável.", cores: ["Preto", "Caramelo", "Burgundy"], tamanhos: ["P", "M", "G"] },
+            { id: 3, nome: "Óculos Aviador Titanium", preco: 459.90, categoria: "Novidades", selo: "Novo", imagem: "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&h=400&fit=crop", descricao: "Óculos de sol com armação em titânio e lentes polarizadas.", cores: ["Dourado", "Preto", "Grafite"], tamanhos: ["Único"] },
+            { id: 4, nome: "Carteira Slim Wallet", preco: 289.00, categoria: "Acessórios", selo: null, imagem: "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400&h=400&fit=crop", descricao: "Carteira minimalista em couro com proteção RFID.", cores: ["Preto", "Marrom", "Azul"], tamanhos: ["Único"] },
+            { id: 5, nome: "Cinto Executive", preco: 199.90, categoria: "Promoções", selo: "Promoção", imagem: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=400&fit=crop", descricao: "Cinto em couro natural com fivela em aço escovado.", cores: ["Preto", "Marrom"], tamanhos: ["85cm", "90cm", "95cm", "100cm"] },
+            { id: 6, nome: "Lenço Seda Premium", preco: 349.00, categoria: "Novidades", selo: "Novo", imagem: "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=400&h=400&fit=crop", descricao: "Lenço 100% seda com estampa exclusiva feita à mão.", cores: ["Azul", "Vermelho", "Verde"], tamanhos: ["70x70cm", "90x90cm"] },
+            { id: 7, nome: "Pulseira Couro Trançado", preco: 159.90, categoria: "Mais vendidos", selo: "Mais vendido", imagem: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=400&h=400&fit=crop", descricao: "Pulseira artesanal em couro trançado com fecho magnético.", cores: ["Preto", "Marrom", "Natural"], tamanhos: ["18cm", "20cm", "22cm"] },
+            { id: 8, nome: "Chapéu Fedora Classic", preco: 279.00, categoria: "Acessórios", selo: null, imagem: "https://images.unsplash.com/photo-1514327605112-b887c0e61c0a?w=400&h=400&fit=crop", descricao: "Chapéu fedora em feltro de lã com fita de cetim.", cores: ["Preto", "Cinza", "Bege"], tamanhos: ["P", "M", "G"] },
+            { id: 9, nome: "Porta-Cartões Metal", preco: 129.90, categoria: "Promoções", selo: "Promoção", imagem: "https://images.unsplash.com/photo-1592155931584-901ac15763e3?w=400&h=400&fit=crop", descricao: "Porta-cartões em alumínio escovado com sistema de ejeção.", cores: ["Prata", "Preto", "Rose Gold"], tamanhos: ["Único"] },
+            { id: 10, nome: "Gravata Seda Italiana", preco: 399.00, categoria: "Mais vendidos", selo: "Mais vendido", imagem: "https://images.unsplash.com/photo-1589756823695-278bc923f962?w=400&h=400&fit=crop", descricao: "Gravata em seda italiana com padrão geométrico sofisticado.", cores: ["Azul Marinho", "Bordô", "Cinza"], tamanhos: ["Único"] },
+            { id: 11, nome: "Abotoaduras Sterling", preco: 599.90, categoria: "Novidades", selo: "Novo", imagem: "https://images.unsplash.com/photo-1590548784585-643d2b9f2925?w=400&h=400&fit=crop", descricao: "Abotoaduras em prata sterling 925 com acabamento polido.", cores: ["Prata", "Dourado", "Ônix"], tamanhos: ["Único"] },
+            { id: 12, nome: "Mochila Urban Elite", preco: 749.00, categoria: "Promoções", selo: "Promoção", imagem: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=400&fit=crop", descricao: "Mochila executiva com compartimento acolchoado para notebook.", cores: ["Preto", "Cinza", "Navy"], tamanhos: ["Único"] }
+        ];
+
+        const categorias = ["Todos", "Novidades", "Mais vendidos", "Promoções", "Acessórios"];
+        const faqData = [
+            { pergunta: "Como funciona o frete?", resposta: "Oferecemos frete grátis para compras acima de R$ 299. Para valores menores, o frete é calculado de acordo com o CEP de entrega. O prazo médio é de 3 a 7 dias úteis." },
+            { pergunta: "Posso trocar um produto?", resposta: "Sim! Aceitamos trocas em até 30 dias após o recebimento. O produto deve estar em perfeitas condições, com etiquetas e embalagem original." },
+            { pergunta: "Quais formas de pagamento?", resposta: "Aceitamos cartões de crédito (até 12x sem juros), débito, PIX e boleto bancário. Todas as transações são seguras e criptografadas." },
+            { pergunta: "Os produtos têm garantia?", resposta: "Todos os nossos produtos possuem garantia de 1 ano contra defeitos de fabricação. Para acionar, basta entrar em contato com nosso suporte." }
+        ];
+
+        let categoriaAtiva = "Todos";
+        let currentProduct = null;
+        let selectedColor = "";
+        let selectedSize = "";
+
+        // Renderizar filtros
+        function renderFilters() {
+            const container = document.getElementById('filters');
+            container.innerHTML = categorias.map(cat => `
+                <button onclick="setCategory('${cat}')" class="filter-btn px-5 py-2.5 rounded-full text-sm font-medium transition-all duration-300 ${categoriaAtiva === cat ? 'bg-gray-900 text-white shadow-lg' : 'bg-gray-100 text-gray-600 hover:bg-gray-200'}">
+                    ${cat}
+                </button>
+            `).join('');
+        }
+
+        // Renderizar produtos
+        function renderProducts() {
+            const searchTerm = document.getElementById('search').value.toLowerCase();
+            const filtrados = produtos.filter(p => {
+                const matchCat = categoriaAtiva === "Todos" || p.categoria === categoriaAtiva;
+                const matchSearch = p.nome.toLowerCase().includes(searchTerm) || p.categoria.toLowerCase().includes(searchTerm);
+                return matchCat && matchSearch;
+            });
+
+            const container = document.getElementById('produtos-grid');
+            const noResults = document.getElementById('no-results');
+
+            if (filtrados.length === 0) {
+                container.innerHTML = '';
+                noResults.classList.remove('hidden');
+            } else {
+                noResults.classList.add('hidden');
+                container.innerHTML = filtrados.map((p, i) => `
+                    <div onclick='openModal(${JSON.stringify(p).replace(/'/g, "&apos;")})' class="group cursor-pointer fade-in" style="animation-delay: ${i * 50}ms">
+                        <div class="relative bg-gray-50 rounded-2xl overflow-hidden mb-4 aspect-square">
+                            ${p.selo ? `<div class="absolute top-4 left-4 z-10 px-3 py-1 rounded-full text-xs font-medium ${p.selo === 'Novo' ? 'bg-emerald-500 text-white' : p.selo === 'Mais vendido' ? 'bg-amber-500 text-white' : 'bg-rose-500 text-white'}">${p.selo}</div>` : ''}
+                            <img src="${p.imagem}" alt="${p.nome}" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy">
+                            <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-500 flex items-center justify-center opacity-0 group-hover:opacity-100">
+                                <span class="px-6 py-2 bg-white text-gray-900 text-sm font-medium rounded-full transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Ver detalhes</span>
+                            </div>
+                        </div>
+                        <div class="px-1">
+                            <p class="text-xs text-gray-400 uppercase tracking-wider mb-1">${p.categoria}</p>
+                            <h3 class="text-base font-medium text-gray-900 mb-2 group-hover:text-amber-600 transition-colors">${p.nome}</h3>
+                            <p class="text-lg font-semibold text-gray-900">R$ ${p.preco.toFixed(2).replace('.', ',')}</p>
+                        </div>
+                    </div>
+                `).join('');
+            }
+        }
+
+        // Renderizar FAQ
+        function renderFaq() {
+            const container = document.getElementById('faq');
+            container.innerHTML = faqData.map((item, i) => `
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100">
+                    <button onclick="toggleFaq(${i})" class="w-full flex items-center justify-between p-6 text-left hover:bg-gray-50 transition-colors">
+                        <span class="font-medium text-gray-900 pr-4">${item.pergunta}</span>
+                        <svg class="w-5 h-5 text-gray-400 flex-shrink-0 faq-icon-${i}" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div id="faq-${i}" class="hidden px-6 pb-6">
+                        <p class="text-gray-600 font-light leading-relaxed">${item.resposta}</p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function toggleFaq(i) {
+            const el = document.getElementById(`faq-${i}`);
+            el.classList.toggle('hidden');
+        }
+
+        function setCategory(cat) {
+            categoriaAtiva = cat;
+            renderFilters();
+            renderProducts();
+        }
+
+        function resetFilters() {
+            categoriaAtiva = "Todos";
+            document.getElementById('search').value = '';
+            renderFilters();
+            renderProducts();
+        }
+
+        function scrollToCatalog() {
+            document.getElementById('catalogo').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function openModal(produto) {
+            currentProduct = produto;
+            selectedColor = produto.cores[0];
+            selectedSize = produto.tamanhos[0];
+            
+            document.getElementById('modal-img').src = produto.imagem;
+            document.getElementById('modal-img').alt = produto.nome;
+            
+            const content = `
+                ${produto.selo ? `<span class="self-start px-3 py-1 rounded-full text-xs font-medium mb-4 ${produto.selo === 'Novo' ? 'bg-emerald-100 text-emerald-700' : produto.selo === 'Mais vendido' ? 'bg-amber-100 text-amber-700' : 'bg-rose-100 text-rose-700'}">${produto.selo}</span>` : ''}
+                <p class="text-xs text-gray-400 uppercase tracking-wider mb-2">${produto.categoria}</p>
+                <h2 class="text-2xl md:text-3xl font-light text-gray-900 mb-2">${produto.nome}</h2>
+                <p class="text-3xl font-semibold text-gray-900 mb-6">R$ ${produto.preco.toFixed(2).replace('.', ',')}</p>
+                <p class="text-gray-600 font-light leading-relaxed mb-8">${produto.descricao}</p>
+                <div class="mb-6">
+                    <p class="text-sm font-medium text-gray-900 mb-3">Cor: <span class="font-normal text-gray-500" id="cor-selected">${selectedColor}</span></p>
+                    <div class="flex gap-2">
+                        ${produto.cores.map(cor => `<button onclick="selectColor('${cor}')" class="color-btn-${cor.replace(/\s/g, '')} px-4 py-2 rounded-full text-sm border transition-all ${selectedColor === cor ? 'border-gray-900 bg-gray-900 text-white' : 'border-gray-200 text-gray-600 hover:border-gray-400'}">${cor}</button>`).join('')}
+                    </div>
+                </div>
+                <div class="mb-8">
+                    <p class="text-sm font-medium text-gray-900 mb-3">Tamanho: <span class="font-normal text-gray-500" id="size-selected">${selectedSize}</span></p>
+                    <div class="flex flex-wrap gap-2">
+                        ${produto.tamanhos.map(tam => `<button onclick="selectSize('${tam}')" class="size-btn-${tam.replace(/\s/g, '')} px-4 py-2 rounded-full text-sm border transition-all ${selectedSize === tam ? 'border-gray-900 bg-gray-900 text-white' : 'border-gray-200 text-gray-600 hover:border-gray-400'}">${tam}</button>`).join('')}
+                    </div>
+                </div>
+                <button onclick="showInterest()" class="w-full py-4 bg-amber-500 hover:bg-amber-600 text-white font-medium rounded-full transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-0.5 mt-auto">Quero este produto</button>
+                <p class="text-center text-xs text-gray-400 mt-4">Este é um projeto demonstrativo</p>
+            `;
+            
+            document.getElementById('modal-content').innerHTML = content;
+            document.getElementById('modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(event) {
+            if (!event || event.target.id === 'modal') {
+                document.getElementById('modal').classList.add('hidden');
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        function selectColor(cor) {
+            selectedColor = cor;
+            document.getElementById('cor-selected').textContent = cor;
+            currentProduct.cores.forEach(c => {
+                const btn = document.querySelector(`.color-btn-${c.replace(/\s/g, '')}`);
+                if (btn) {
+                    if (c === cor) {
+                        btn.className = `color-btn-${c.replace(/\s/g, '')} px-4 py-2 rounded-full text-sm border transition-all border-gray-900 bg-gray-900 text-white`;
+                    } else {
+                        btn.className = `color-btn-${c.replace(/\s/g, '')} px-4 py-2 rounded-full text-sm border transition-all border-gray-200 text-gray-600 hover:border-gray-400`;
+                    }
+                }
+            });
+        }
+
+        function selectSize(tam) {
+            selectedSize = tam;
+            document.getElementById('size-selected').textContent = tam;
+            currentProduct.tamanhos.forEach(t => {
+                const btn = document.querySelector(`.size-btn-${t.replace(/\s/g, '')}`);
+                if (btn) {
+                    if (t === tam) {
+                        btn.className = `size-btn-${t.replace(/\s/g, '')} px-4 py-2 rounded-full text-sm border transition-all border-gray-900 bg-gray-900 text-white`;
+                    } else {
+                        btn.className = `size-btn-${t.replace(/\s/g, '')} px-4 py-2 rounded-full text-sm border transition-all border-gray-200 text-gray-600 hover:border-gray-400`;
+                    }
+                }
+            });
+        }
+
+        function showInterest() {
+            alert("Projeto demonstrativo — no site real você terá o fluxo de compra configurado.");
+        }
+
+        // Init
+        document.getElementById('search').addEventListener('input', renderProducts);
+        renderFilters();
+        renderProducts();
+        renderFaq();
+    </script>
+</body>
+</html>
